@@ -63,3 +63,4 @@ doc/
 build/
 weidey-admin/src/main/resources/static/
 docs/dev
+.claude
